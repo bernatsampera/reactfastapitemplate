@@ -13,6 +13,7 @@ A full-stack template with React frontend and FastAPI backend.
 
    ```bash
    make setup-env    # Set up Python environment
+   source backend/.venv/bin/activate # Activate venv
    make install      # Install all dependencies
    ```
 
